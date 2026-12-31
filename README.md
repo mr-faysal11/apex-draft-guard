@@ -4,7 +4,7 @@ Oracle APEX dynamic action plug-in that saves unsaved form changes as a draft on
 
 Requires APEX 24.1 or later and Oracle Database 19c or later.
 
-![Draft Guard](preview.png)
+![Draft Guard](Screenshot%202026-12-31%20115838.png)
 
 ## Status: beta
 

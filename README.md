@@ -6,11 +6,16 @@ Requires APEX 24.1 or later and Oracle Database 19c or later.
 
 ![Draft Guard](Screenshot%202026-12-31%20115838.png)
 
+## Demo
+
+[Try the demo](https://oracleapex.com/ords/r/workfortest/draft-guard-demo/login). Type any made-up name, no password. Do not enter real data.
+
 ## Status: beta
 
-Tested on APEX 24.1.6 with Oracle Database 19.3: text field, Popup LOV and select list on a form page, including auto-save, restore, discard, create, update and a failed validation.
+- **APEX 24.1.6, Oracle Database 19.3:** text field, Popup LOV and select list, including auto-save, restore, discard, create, update and a failed validation.
+- **APEX 26.2.2, Oracle Database 23.26:** text field, date picker, cascading select lists, rich text editor and number field, including restore after a database error and separate drafts per record.
 
-Not tested yet: date picker, rich text editor, cascading lists, and APEX 24.2, 26.1 and 26.2. Please report problems under Issues.
+Not tested yet: APEX 24.2 and 26.1, multi-value items, and modal dialog pages. Please report problems under Issues.
 
 ## Install
 
@@ -20,7 +25,7 @@ Not tested yet: date picker, rich text editor, cascading lists, and APEX 24.2, 2
 ## Add it to a form page
 
 1. Create a dynamic action with the event **Page Load** and the true action **Draft Guard [Plug-In]**.
-2. Set **Record Key Item(s)** to the primary key item, for example `P10_ID`, and turn on **Fire on Initialization**.
+2. Set **Record Key Item(s)** to the primary key item, for example `P10_ID`, and turn on **Fire on Initialization** if your APEX version shows that setting.
 3. Add a page process of type Execute Code, placed **before** the form's DML process:
 
    ```sql

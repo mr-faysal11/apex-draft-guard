@@ -1,7 +1,7 @@
 {
   "name": "Draft Guard",
   "version": "0.9.0",
-  "description": "Saves unsaved form changes as a draft on the server and offers to restore them later, for example after a session timeout, a closed browser or a crash. Drafts are kept per user, page and record. Beta release, tested on APEX 24.1.",
+  "description": "Saves unsaved form changes as a draft on the server and offers to restore them later, for example after a session timeout, a closed browser or a crash. Drafts are kept per user, page and record. Beta release, tested on APEX 24.1 and 26.2.",
   "keywords": [
     "draft",
     "autosave",
@@ -29,15 +29,18 @@
   },
   "oracle": {
     "versions": [
-      "19.0.0"
+      "19.0.0",
+      "23.0.0"
     ],
     "apex": {
       "versions": [
-        "24.1.0"
+        "24.1.0",
+        "26.2.0"
       ],
       "plugin": {
         "internalName": "COM.FAISALMEHMOOD.DRAFT_GUARD",
         "type": "dynamic action",
+        "demo": "https://oracleapex.com/ords/r/workfortest/draft-guard-demo/login",
         "previewImage": "https://raw.githubusercontent.com/mr-faysal11/apex-draft-guard/main/Screenshot%202026-12-31%20115838.png"
       }
     }
